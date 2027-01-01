@@ -1,0 +1,352 @@
+{
+  "name": "杰的 IPA 专属源",
+  "identifier": "io.github.lhjtbk27-star.jie-ipa-source",
+  "subtitle": "杰常用的 GitHub IPA，一条地址聚合更新",
+  "description": "聚合杰常用 App 的官方 GitHub Release 安装包，下载地址全部直达各项目官方仓库，不转存、不改包。在 LCSign 里用自己的证书签名安装；签名时请保持原 Bundle ID 与 App Groups 设置，才能覆盖更新并保留数据。",
+  "iconURL": "https://raw.githubusercontent.com/lhjtbk27-star/jie-ipa-source/main/icons/bigglass.png",
+  "sourceicon": "https://raw.githubusercontent.com/lhjtbk27-star/jie-ipa-source/main/icons/bigglass.png",
+  "tintColor": "#1F6F5B",
+  "sourceURL": "https://raw.githubusercontent.com/lhjtbk27-star/jie-ipa-source/main/apps.json",
+  "website": "https://github.com/lhjtbk27-star/jie-ipa-source",
+  "apps": [
+    {
+      "name": "GestaltX",
+      "bundleIdentifier": "com.huami.gestultx",
+      "developerName": "huami1314",
+      "subtitle": "MobileGestalt 预设编辑工具",
+      "localizedDescription": "MobileGestalt 预设编辑、壁纸与系统定制工具。签名需保留 App Group，App 与分享扩展要用同一个 Group。",
+      "iconURL": "https://raw.githubusercontent.com/lhjtbk27-star/jie-ipa-source/main/icons/gestaltx.png",
+      "tintColor": "#5B5BD6",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2.4",
+          "buildVersion": "12230121",
+          "date": "2026-12-22T17:32:00Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.4/CHANGELOG_ZH-CN.md)\n\nBuild `12230121`.\n\n### Fixed\n\n- Fixed MobileGestalt token acquisition failing on iOS 27.3.1 after the App Group container path switches to another UUID.\n- Improved LiveContainer handling: safely supports an additional empty App Group on iOS 27.3+ while active and protected containers remain blocked.\n- Removed the ineffective legacy fallback after iOS 27.3+ race failures.",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+          "size": 7142403,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "1.2.4",
+      "versionDate": "2026-12-22T17:32:00Z",
+      "versionDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.4/CHANGELOG_ZH-CN.md)\n\nBuild `12230121`.\n\n### Fixed\n\n- Fixed MobileGestalt token acquisition failing on iOS 27.3.1 after the App Group container path switches to another UUID.\n- Improved LiveContainer handling: safely supports an additional empty App Group on iOS 27.3+ while active and protected containers remain blocked.\n- Removed the ineffective legacy fallback after iOS 27.3+ race failures.",
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+      "size": 7142403
+    },
+    {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "subtitle": "钱包卡面、状态栏与系统定制",
+      "localizedDescription": "钱包卡面、状态栏、液态玻璃与系统定制工具。只收 .ipa，不收巨魔 .tipa。",
+      "iconURL": "https://raw.githubusercontent.com/lhjtbk27-star/jie-ipa-source/main/icons/facet.png",
+      "tintColor": "#8E8E93",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.4.12",
+          "buildVersion": "13",
+          "date": "2026-12-31T08:22:32Z",
+          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed the time colon overlapping the digits next to it with some fonts.\n- Fixed letters, digits, punctuation and Japanese kana sitting slightly off to one side after applying a font.\n- Fixed character size and line spacing adjustments having no effect on English, digits and Japanese.\n\n### Added\n\n- Added a Chinese punctuation spacing adjustment.\n\n---\n\n支持 iOS/iPadOS 27.0–27.2.1。\n\n### 修复\n\n- 修复部分字体的时间冒号与旁边数字重叠的问题。\n- 修复应用字体后英文、数字、标点和日文假名左右位置略有偏移的问题。\n- 修复字面大小和行距调整对英文、数字和日文不生效的问题。\n\n### 新增\n\n- 新增中文标点间距调整。",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
+          "size": 4251661,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "0.4.12",
+      "versionDate": "2026-12-31T08:22:32Z",
+      "versionDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed the time colon overlapping the digits next to it with some fonts.\n- Fixed letters, digits, punctuation and Japanese kana sitting slightly off to one side after applying a font.\n- Fixed character size and line spacing adjustments having no effect on English, digits and Japanese.\n\n### Added\n\n- Added a Chinese punctuation spacing adjustment.\n\n---\n\n支持 iOS/iPadOS 27.0–27.2.1。\n\n### 修复\n\n- 修复部分字体的时间冒号与旁边数字重叠的问题。\n- 修复应用字体后英文、数字、标点和日文假名左右位置略有偏移的问题。\n- 修复字面大小和行距调整对英文、数字和日文不生效的问题。\n\n### 新增\n\n- 新增中文标点间距调整。",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
+      "size": 4251661
+    },
+    {
+      "name": "Erosion-CN",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "developerName": "Kianuni",
+      "subtitle": "Erosion 中英双语版（官方仓库）",
+      "localizedDescription": "iOS 系统定制工具箱中英双语版，来自 Kianuni/Erosion-CN 官方 Release。签名需保留 App Group。",
+      "iconURL": "https://raw.githubusercontent.com/lhjtbk27-star/jie-ipa-source/main/icons/erosion-cn.png",
+      "tintColor": "#F28C28",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.19",
+          "buildVersion": "44",
+          "date": "2026-12-24T08:36:10Z",
+          "localizedDescription": "## Erosion-CN v1.0.19 (Build 44)\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了 `/var/mobile/Library` 本地载体授权的参数格式与快速目录定位，真机实测已打通 `iOS / iPadOS 26.0 - 27.4 beta` 的「液态玻璃与帧率浮窗」及「桌面布局快照」原位读写（[#124](https://github.com/Kianuni/Erosion-CN/issues/124)、[#128](https://github.com/Kianuni/Erosion-CN/issues/128)、[#130](https://github.com/Kianuni/Erosion-CN/issues/130)）。\n- 调整 `/var/mobile/Library` 授权失败路径，跳过无效的 10 秒全盘扫描回退。\n\n#### English\n- Fixed local carrier authorization format and fast directory lookup for `/var/mobile/Library`, enabling in-place read/write in *Glass & Metal HUD* and *Home-Screen Icon Layout Snapshots* across `iOS / iPadOS 26.0 - 27.4 beta` ([#124](https://github.com/Kianuni/Erosion-CN/issues/124), [#128](https://github.com/Kianuni/Erosion-CN/issues/128), [#130](https://github.com/Kianuni/Erosion-CN/issues/130)).\n- Updated `/var/mobile/Library` fallback handling to skip redundant 10-second full-disk scans on failure.\n\n---\n\n### 构建校验 / Build Verification\n- **IPA**: `Erosion_v1.0.19_Bilingual.ipa`\n- **Version**: `1.0.19` (`Build 44`)\n- **Size**: `7494917 bytes`\n- **SHA-256**: `15ba3749a3cc099bffc78de8c0e224f8e963a15f904987f29e4e0d35578e89d1`",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.19/Erosion_v1.0.19_Bilingual.ipa",
+          "size": 7494917,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "1.0.19",
+      "versionDate": "2026-12-24T08:36:10Z",
+      "versionDescription": "## Erosion-CN v1.0.19 (Build 44)\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了 `/var/mobile/Library` 本地载体授权的参数格式与快速目录定位，真机实测已打通 `iOS / iPadOS 26.0 - 27.4 beta` 的「液态玻璃与帧率浮窗」及「桌面布局快照」原位读写（[#124](https://github.com/Kianuni/Erosion-CN/issues/124)、[#128](https://github.com/Kianuni/Erosion-CN/issues/128)、[#130](https://github.com/Kianuni/Erosion-CN/issues/130)）。\n- 调整 `/var/mobile/Library` 授权失败路径，跳过无效的 10 秒全盘扫描回退。\n\n#### English\n- Fixed local carrier authorization format and fast directory lookup for `/var/mobile/Library`, enabling in-place read/write in *Glass & Metal HUD* and *Home-Screen Icon Layout Snapshots* across `iOS / iPadOS 26.0 - 27.4 beta` ([#124](https://github.com/Kianuni/Erosion-CN/issues/124), [#128](https://github.com/Kianuni/Erosion-CN/issues/128), [#130](https://github.com/Kianuni/Erosion-CN/issues/130)).\n- Updated `/var/mobile/Library` fallback handling to skip redundant 10-second full-disk scans on failure.\n\n---\n\n### 构建校验 / Build Verification\n- **IPA**: `Erosion_v1.0.19_Bilingual.ipa`\n- **Version**: `1.0.19` (`Build 44`)\n- **Size**: `7494917 bytes`\n- **SHA-256**: `15ba3749a3cc099bffc78de8c0e224f8e963a15f904987f29e4e0d35578e89d1`",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.19/Erosion_v1.0.19_Bilingual.ipa",
+      "size": 7494917
+    },
+    {
+      "name": "微信实验室",
+      "bundleIdentifier": "com.huami.wclab",
+      "developerName": "huami1314",
+      "subtitle": "开关微信灰度实验（WCLab）",
+      "localizedDescription": "在 iPhone 上开关微信灰度实验，不注入、不重签微信。只收侧载 .ipa，不收巨魔 .tipa。",
+      "iconURL": "https://raw.githubusercontent.com/lhjtbk27-star/jie-ipa-source/main/icons/wclab.png",
+      "tintColor": "#07C160",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.0.6",
+          "buildVersion": "12311621",
+          "date": "2026-12-31T08:22:18Z",
+          "localizedDescription": "- 新增：实验配置里的「恢复官方配置」——灰度改乱后，一键删除微信下发的实验缓存，让微信重新拉取；删除前自动备份，免打扰设置不受影响\n- 说明：操作前请先彻底退出微信；重新下发的时间由微信服务器决定，不一定立刻恢复",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.6/WCLab_2.0.6.ipa",
+          "size": 1164982,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "2.0.6",
+      "versionDate": "2026-12-31T08:22:18Z",
+      "versionDescription": "- 新增：实验配置里的「恢复官方配置」——灰度改乱后，一键删除微信下发的实验缓存，让微信重新拉取；删除前自动备份，免打扰设置不受影响\n- 说明：操作前请先彻底退出微信；重新下发的时间由微信服务器决定，不一定立刻恢复",
+      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.6/WCLab_2.0.6.ipa",
+      "size": 1164982
+    },
+    {
+      "name": "微信玻璃开关",
+      "bundleIdentifier": "com.example.wcduoglass",
+      "developerName": "PIE-xu",
+      "subtitle": "直板机开启微信液态玻璃",
+      "localizedDescription": "为直板 iPhone 开启微信液态玻璃界面。签名必须保留 App Groups。",
+      "iconURL": "https://raw.githubusercontent.com/lhjtbk27-star/jie-ipa-source/main/icons/wcduoglass.png",
+      "tintColor": "#07C160",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "buildVersion": "3",
+          "date": "2026-12-07T13:01:58Z",
+          "localizedDescription": "> [!CAUTION]\n> **只在作者的单一设备上验证过：iPhone（iOS 27.2）+ 微信 8.0.81。**\n> 其他机型、iOS 版本、微信版本**均未测试**。本项目依赖一个 iOS 沙盒漏洞，并会改写微信的私有数据文件。\n> **使用造成的任何后果由使用者自行承担，作者不承担任何责任。**\n\n## 这是什么\n\n在**非 iPhone Duo 的直板机**上，用数据层方式打开微信 8.0.81 的液态玻璃（Liquid Glass）界面。\n**不注入 dylib、不重签微信、不越狱** —— 只改微信自己留在本地的实验缓存文件。\n\n往 `<微信 Data 容器>/Library/WechatPrivate/<MD5(用户名)>/mmexpt/` 下的\n`exptappkey.cache` / `exptappitem.cache` 各插入一条 `clicfg_ios26_redesign_enabled` 条目，\n让微信读到自己「被下发」了这个实验。\n\n## 下载\n\n| 文件 | 说明 |\n|---|---|\n| `WCDuoGlass-1.0.2.ipa` | 662 KB，arm64，ad-hoc 签名，**已内嵌 App Group entitlement** |\n\nSHA256：`0dbbe0cf193bdc55a9edf3eafed46b0a6fb2eec04bf9b979c263b193f754a999`\n\n## 安装\n\n1. 用 **AltStore / SideStore / Sideloadly** 侧载 `WCDuoGlass-1.0.2.ipa`。\n2. 签名时**必须保留 App Groups 能力**。AltStore / SideStore 自动处理；Sideloadly 需勾选保留 entitlements。\n\n## 使用\n\n1. **完全退出微信**（上滑清掉后台）—— 微信运行时会把内存里的实验表写回磁盘，覆盖你的修改。\n2. 「诊断」页 →「检测沙盒能力」，确认返回 handle ≥ 0。\n3. 「诊断」页 →「定位实验目录」，应该能看到 `mmexpt` 目录。\n4. 「开关」页 → 打开开关。**开 = 写入并设为 1，关 = 还原到修改前的状态。**\n5. **冷启动微信**。\n\n## 运行环境\n\n| 项 | 要求 |\n|---|---|\n| **iOS** | **27.3 beta 1 及以下**（沙盒漏洞在 27.3 beta 2 已修补；**27.2 实测可用**） |\n| **微信** | **8.0.81** |\n| **设备** | 未越狱的直板 iPhone |\n| **签名** | 必须保留 App Groups |\n| **账号** | 微信已登录过至少一次（否则没有 `mmexpt` 目录） |\n\n## 本版更新\n\n### 实验目录定位修复\n\n实验缓存的真实路径是 `Library/WechatPrivate/<MD5(用户名)>/mmexpt/`，\n来自微信的 `+[CUtility GetLibraryCachePath]` —— 该方法名带 Cache，实际取的是 `NSLibraryDirectory`\n并追加 `/WechatPrivate`，**不在 `Library/Caches` 下**。此前版本按 `Library/Caches` 探测，全部落空。\n\n「定位实验目录」现在是两阶段：\n\n1. **直接定位** —— 按已知布局直接 `stat` 候选路径，主路径为 `Library/WechatPrivate/<账号>/mmexpt`，\n   其余为兼容兜底（`Library/WechatPrivate/mmexpt`、`Library/Caches/<账号>/mmexpt`、\n   `Library/Caches/mmexpt`、`Library/Caches/com.tencent.xin/<账号>/mmexpt`）。\n   命中即返回，**完全不进入全树扫描**；日志会注明 `exptappkey.cache` / `exptappitem.cache` 是否在位。\n2. **全树遍历兜底** —— 直接定位未命中时才走优先级遍历，`Library/WechatPrivate` 优先。\n\n**日志结论不再假阴性**：以往在条目预算用尽或超时时会写「整棵容器树里没有名为 mmexpt 的目录」——\n扫描没跑完并不能断定不存在。现在改为「扫描未完成，无法断定 mmexpt 不存在」，并给出冷启动重试建议。\n只有扫描完整跑完且直接定位也未命中时，才会给出可信的「不存在」结论。\n\n设备实测：直接定位一次命中 `Library/Wec",
+          "downloadURL": "https://github.com/PIE-xu/WCDuoGlass/releases/download/v1.0.2/WCDuoGlass-1.0.2.ipa",
+          "size": 677731,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "1.0.2",
+      "versionDate": "2026-12-07T13:01:58Z",
+      "versionDescription": "> [!CAUTION]\n> **只在作者的单一设备上验证过：iPhone（iOS 27.2）+ 微信 8.0.81。**\n> 其他机型、iOS 版本、微信版本**均未测试**。本项目依赖一个 iOS 沙盒漏洞，并会改写微信的私有数据文件。\n> **使用造成的任何后果由使用者自行承担，作者不承担任何责任。**\n\n## 这是什么\n\n在**非 iPhone Duo 的直板机**上，用数据层方式打开微信 8.0.81 的液态玻璃（Liquid Glass）界面。\n**不注入 dylib、不重签微信、不越狱** —— 只改微信自己留在本地的实验缓存文件。\n\n往 `<微信 Data 容器>/Library/WechatPrivate/<MD5(用户名)>/mmexpt/` 下的\n`exptappkey.cache` / `exptappitem.cache` 各插入一条 `clicfg_ios26_redesign_enabled` 条目，\n让微信读到自己「被下发」了这个实验。\n\n## 下载\n\n| 文件 | 说明 |\n|---|---|\n| `WCDuoGlass-1.0.2.ipa` | 662 KB，arm64，ad-hoc 签名，**已内嵌 App Group entitlement** |\n\nSHA256：`0dbbe0cf193bdc55a9edf3eafed46b0a6fb2eec04bf9b979c263b193f754a999`\n\n## 安装\n\n1. 用 **AltStore / SideStore / Sideloadly** 侧载 `WCDuoGlass-1.0.2.ipa`。\n2. 签名时**必须保留 App Groups 能力**。AltStore / SideStore 自动处理；Sideloadly 需勾选保留 entitlements。\n\n## 使用\n\n1. **完全退出微信**（上滑清掉后台）—— 微信运行时会把内存里的实验表写回磁盘，覆盖你的修改。\n2. 「诊断」页 →「检测沙盒能力」，确认返回 handle ≥ 0。\n3. 「诊断」页 →「定位实验目录」，应该能看到 `mmexpt` 目录。\n4. 「开关」页 → 打开开关。**开 = 写入并设为 1，关 = 还原到修改前的状态。**\n5. **冷启动微信**。\n\n## 运行环境\n\n| 项 | 要求 |\n|---|---|\n| **iOS** | **27.3 beta 1 及以下**（沙盒漏洞在 27.3 beta 2 已修补；**27.2 实测可用**） |\n| **微信** | **8.0.81** |\n| **设备** | 未越狱的直板 iPhone |\n| **签名** | 必须保留 App Groups |\n| **账号** | 微信已登录过至少一次（否则没有 `mmexpt` 目录） |\n\n## 本版更新\n\n### 实验目录定位修复\n\n实验缓存的真实路径是 `Library/WechatPrivate/<MD5(用户名)>/mmexpt/`，\n来自微信的 `+[CUtility GetLibraryCachePath]` —— 该方法名带 Cache，实际取的是 `NSLibraryDirectory`\n并追加 `/WechatPrivate`，**不在 `Library/Caches` 下**。此前版本按 `Library/Caches` 探测，全部落空。\n\n「定位实验目录」现在是两阶段：\n\n1. **直接定位** —— 按已知布局直接 `stat` 候选路径，主路径为 `Library/WechatPrivate/<账号>/mmexpt`，\n   其余为兼容兜底（`Library/WechatPrivate/mmexpt`、`Library/Caches/<账号>/mmexpt`、\n   `Library/Caches/mmexpt`、`Library/Caches/com.tencent.xin/<账号>/mmexpt`）。\n   命中即返回，**完全不进入全树扫描**；日志会注明 `exptappkey.cache` / `exptappitem.cache` 是否在位。\n2. **全树遍历兜底** —— 直接定位未命中时才走优先级遍历，`Library/WechatPrivate` 优先。\n\n**日志结论不再假阴性**：以往在条目预算用尽或超时时会写「整棵容器树里没有名为 mmexpt 的目录」——\n扫描没跑完并不能断定不存在。现在改为「扫描未完成，无法断定 mmexpt 不存在」，并给出冷启动重试建议。\n只有扫描完整跑完且直接定位也未命中时，才会给出可信的「不存在」结论。\n\n设备实测：直接定位一次命中 `Library/Wec",
+      "downloadURL": "https://github.com/PIE-xu/WCDuoGlass/releases/download/v1.0.2/WCDuoGlass-1.0.2.ipa",
+      "size": 677731
+    },
+    {
+      "name": "液态玻璃助手",
+      "bundleIdentifier": "com.zhosix.glass",
+      "developerName": "zhosix",
+      "subtitle": "多款 App 数据层开启液态玻璃",
+      "localizedDescription": "在直板机上为微信、QQ、X、小红书等 App 开启液态玻璃界面，只改本地实验配置。",
+      "iconURL": "https://raw.githubusercontent.com/lhjtbk27-star/jie-ipa-source/main/icons/liquidglasshelper.png",
+      "tintColor": "#5AC8FA",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.6",
+          "buildVersion": "7",
+          "date": "2026-12-22T03:49:57Z",
+          "localizedDescription": "增强微博和小红书稳定性",
+          "downloadURL": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.6/LiquidGlassHelper-1.0.6.ipa",
+          "size": 1959221,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "1.0.6",
+      "versionDate": "2026-12-22T03:49:57Z",
+      "versionDescription": "增强微博和小红书稳定性",
+      "downloadURL": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.6/LiquidGlassHelper-1.0.6.ipa",
+      "size": 1959221
+    },
+    {
+      "name": "直板也要玻璃",
+      "bundleIdentifier": "com.vct.glassforslabs",
+      "developerName": "VincentGan260",
+      "subtitle": "直板机批量设置液态玻璃",
+      "localizedDescription": "为直板 iPhone 单独或批量设置微信、QQ、小红书等应用的液态玻璃效果，支持状态检查与还原。",
+      "iconURL": "https://raw.githubusercontent.com/lhjtbk27-star/jie-ipa-source/main/icons/glassforslabs.png",
+      "tintColor": "#34C759",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.3",
+          "buildVersion": "26",
+          "date": "2026-12-29T15:52:57Z",
+          "localizedDescription": "v2.3 更新日志\n\n新增应用\n· 新增腾讯视频：可开启系统原生玻璃底栏，界面适配问题较多，请谨慎开启。\n\nX\n· 适配 X 12.53，按账号开启七项液态玻璃效果；官方高光入口已开放，高光本身默认关闭，可在 X 的「设置和隐私 → 外观」中开启。\n\nTikTok\n· 支持亚太版：全球版和亚太版都可以检查、开启、关闭和还原底栏液态玻璃。\n\n温馨提示：操作前请先完全退出目标应用；重签时保持默认设置即可。本工具免费开源发布，严禁倒卖。",
+          "downloadURL": "https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.3/GlassForSlabs_2.3.ipa",
+          "size": 8333160,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "2.3",
+      "versionDate": "2026-12-29T15:52:57Z",
+      "versionDescription": "v2.3 更新日志\n\n新增应用\n· 新增腾讯视频：可开启系统原生玻璃底栏，界面适配问题较多，请谨慎开启。\n\nX\n· 适配 X 12.53，按账号开启七项液态玻璃效果；官方高光入口已开放，高光本身默认关闭，可在 X 的「设置和隐私 → 外观」中开启。\n\nTikTok\n· 支持亚太版：全球版和亚太版都可以检查、开启、关闭和还原底栏液态玻璃。\n\n温馨提示：操作前请先完全退出目标应用；重签时保持默认设置即可。本工具免费开源发布，严禁倒卖。",
+      "downloadURL": "https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.3/GlassForSlabs_2.3.ipa",
+      "size": 8333160
+    },
+    {
+      "name": "RedGlass",
+      "bundleIdentifier": "dev.redglass.switch",
+      "developerName": "anothermio-pixel",
+      "subtitle": "小红书液态玻璃开启工具",
+      "localizedDescription": "为小红书开启液态玻璃界面。侧载时保留 App Groups，升级保留原签名身份与 Bundle ID。",
+      "iconURL": "https://raw.githubusercontent.com/lhjtbk27-star/jie-ipa-source/main/icons/redglass.png",
+      "tintColor": "#FF2442",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.16",
+          "buildVersion": "20",
+          "date": "2026-12-13T05:51:05Z",
+          "localizedDescription": "自动构建的 unsigned IPA，请用 AltStore / SideStore 重新签名并保留 App Groups 后安装。",
+          "downloadURL": "https://github.com/anothermio-pixel/RedGlassSwitch-build-116/releases/download/v1.1.4/RedGlassSwitch-1.1.4-unsigned.ipa",
+          "size": 2026469,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "1.16",
+      "versionDate": "2026-12-13T05:51:05Z",
+      "versionDescription": "自动构建的 unsigned IPA，请用 AltStore / SideStore 重新签名并保留 App Groups 后安装。",
+      "downloadURL": "https://github.com/anothermio-pixel/RedGlassSwitch-build-116/releases/download/v1.1.4/RedGlassSwitch-1.1.4-unsigned.ipa",
+      "size": 2026469
+    },
+    {
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "developerName": "Mikasa-san",
+      "subtitle": "免越狱系统定制工具箱",
+      "localizedDescription": "图标主题、壁纸、状态栏、钱包卡面与液态玻璃等系统定制工具。签名需保留 App Group。",
+      "iconURL": "https://raw.githubusercontent.com/lhjtbk27-star/jie-ipa-source/main/icons/samae.png",
+      "tintColor": "#AF52DE",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.9.3",
+          "buildVersion": "38",
+          "date": "2026-12-31T15:19:43Z",
+          "localizedDescription": "Samae 3.9.3\n\nThis release collects the changelogs from 3.9.2 through 3.9.3; the previous published release was 3.9.1.\n\n## 3.9.3\n\nPort JinSB 2.0.1 through 2.1.2 onto Samae Native Runtime; keep 3.9.2's Icon Themes fixes.\n\n- **New compiled tweaks.** Add **RealActionButton** (one and two Action-button presses, with separate app/shortcut targets), **ClipLog** (copied-text/image history opened from the keyboard or the Action button) and **Themes** (SnowBoard/Anemone icon themes from `Documents/Themes`). Add their schemas to the Tweaks tab and regenerate the app engines. ClipLog reads the pasteboard off SpringBoard's main thread, preserves picked images without a file address, and the new tweaks use the shared timer and preference runtime.\n- **Atria, 2nd and NetHUD.** Atria gets Home Screen/folder/App Library label switches plus welcome-text and weather-icon switches. Its App Library falls back to the stock layout provider when the tweak arrives late. 2nd leaves two-line clock text alone; NetHUD applies the last colour of a quick burst instead of the first.\n- **Injection on a different shared-cache address.** App targets that map the system libraries elsewhere (WeChat on A15 and later) now get relocated shared-cache pointers in both directions, and app injection finds their system libraries. The 27.0.1 lock swap checks the known stack depth first, cutting the time the task lock is held. Early 27.0 beta ANE errors reported as `Program load failure (0x10004)` are accepted as the pinned post-store reject.\n- **Lower battery use.** The call pump waits on the result word for the target's wake-up instead of polling every 0.5 ms, with fallback if wake-ups fail. Tweak and JavaScript timers rest while the display is off. The keep-alive assertion asks RunningBoard for stronger termination resistance and a jetsam priority.\n- **Model-copy cleanup.** Remember models loaded or compiled with an ANE statistics mask and purge their copies through the ANE client after the kernel session. The",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa",
+          "size": 21661201,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "3.9.3",
+      "versionDate": "2026-12-31T15:19:43Z",
+      "versionDescription": "Samae 3.9.3\n\nThis release collects the changelogs from 3.9.2 through 3.9.3; the previous published release was 3.9.1.\n\n## 3.9.3\n\nPort JinSB 2.0.1 through 2.1.2 onto Samae Native Runtime; keep 3.9.2's Icon Themes fixes.\n\n- **New compiled tweaks.** Add **RealActionButton** (one and two Action-button presses, with separate app/shortcut targets), **ClipLog** (copied-text/image history opened from the keyboard or the Action button) and **Themes** (SnowBoard/Anemone icon themes from `Documents/Themes`). Add their schemas to the Tweaks tab and regenerate the app engines. ClipLog reads the pasteboard off SpringBoard's main thread, preserves picked images without a file address, and the new tweaks use the shared timer and preference runtime.\n- **Atria, 2nd and NetHUD.** Atria gets Home Screen/folder/App Library label switches plus welcome-text and weather-icon switches. Its App Library falls back to the stock layout provider when the tweak arrives late. 2nd leaves two-line clock text alone; NetHUD applies the last colour of a quick burst instead of the first.\n- **Injection on a different shared-cache address.** App targets that map the system libraries elsewhere (WeChat on A15 and later) now get relocated shared-cache pointers in both directions, and app injection finds their system libraries. The 27.0.1 lock swap checks the known stack depth first, cutting the time the task lock is held. Early 27.0 beta ANE errors reported as `Program load failure (0x10004)` are accepted as the pinned post-store reject.\n- **Lower battery use.** The call pump waits on the result word for the target's wake-up instead of polling every 0.5 ms, with fallback if wake-ups fail. Tweak and JavaScript timers rest while the display is off. The keep-alive assertion asks RunningBoard for stronger termination resistance and a jetsam priority.\n- **Model-copy cleanup.** Remember models loaded or compiled with an ANE statistics mask and purge their copies through the ANE client after the kernel session. The",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa",
+      "size": 21661201
+    },
+    {
+      "name": "爱啪思道",
+      "bundleIdentifier": "wiki.qaq.Asspp",
+      "developerName": "Lakr233",
+      "subtitle": "多账号 App Store 辅助下载（仓库已归档）",
+      "localizedDescription": "支持多账号的 App Store 辅助下载工具。作者提醒签名时不要修改 Bundle ID。原仓库已归档，这里收的是公开的最新版，后续可能不再更新。",
+      "iconURL": "https://raw.githubusercontent.com/lhjtbk27-star/jie-ipa-source/main/icons/asspp.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "4.2.0",
+          "buildVersion": "0",
+          "date": "2026-10-20T03:08:48Z",
+          "localizedDescription": "## Changes\n\n- Recover downloads when Apple returns an empty HTTP 500 by retrying the version-pinned request through the bag’s update endpoint.\n- Update ApplePackage to 2.0.3 with Swift 6.2 compatibility fixes.\n- Report Keychain save failures before completing login, and preserve stored data when loading fails.\n- Improve empty account layout, editable device identifiers, and account table column widths.\n- Remove personal metadata from bundled installation certificates and omit the CA private key.\n- Explicitly clear development teams for release builds and check packaged artifacts before publication.\n\n## Installation certificate\n\nThe local installation CA was replaced to remove personal metadata. If you use OTA installation, install and trust the new certificate from Settings after updating.\n\nThe release contains an unsigned iOS IPA and a macOS ZIP without a personal development team.",
+          "downloadURL": "https://github.com/Lakr233/Asspp/releases/download/4.2.2/Asspp.ipa",
+          "size": 16458246,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "4.2.0",
+      "versionDate": "2026-10-20T03:08:48Z",
+      "versionDescription": "## Changes\n\n- Recover downloads when Apple returns an empty HTTP 500 by retrying the version-pinned request through the bag’s update endpoint.\n- Update ApplePackage to 2.0.3 with Swift 6.2 compatibility fixes.\n- Report Keychain save failures before completing login, and preserve stored data when loading fails.\n- Improve empty account layout, editable device identifiers, and account table column widths.\n- Remove personal metadata from bundled installation certificates and omit the CA private key.\n- Explicitly clear development teams for release builds and check packaged artifacts before publication.\n\n## Installation certificate\n\nThe local installation CA was replaced to remove personal metadata. If you use OTA installation, install and trust the new certificate from Settings after updating.\n\nThe release contains an unsigned iOS IPA and a macOS ZIP without a personal development team.",
+      "downloadURL": "https://github.com/Lakr233/Asspp/releases/download/4.2.2/Asspp.ipa",
+      "size": 16458246
+    },
+    {
+      "name": "iPadn",
+      "bundleIdentifier": "app.local.iPadn",
+      "developerName": "mengangs",
+      "subtitle": "公开版最新 v2.3.5，新版走爱发电",
+      "localizedDescription": "搜索、下载、安装你拥有的 App，支持历史版本。公开仓库只到 v2.3.5，v3.0+ 官方新版走爱发电与机器人渠道，这里收的是公开最新版完整包（非 lite）。",
+      "iconURL": "https://raw.githubusercontent.com/lhjtbk27-star/jie-ipa-source/main/icons/ipadn.png",
+      "tintColor": "#1C1C1E",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.3.5",
+          "buildVersion": "41",
+          "date": "2026-11-23T15:22:43Z",
+          "localizedDescription": "## iPadn 2.3.5\r\n\r\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\r\n\r\n本次为 **v2.3.5** 稳定性修复与体验升级版：根治 **iOS 16.0–16.2 强链接符号闪退**、**iOS 27.2 beta 2 历史版本加载闪退** 与 **iPadOS 全屏/专业模式导航栏异常**；**TestFlight 现支持切换下载 Apple TV 等多平台测试包**并统一展示单色客户端标识，同时修复大型/多变体游戏误报「产物校验失败，已清理」及详情页顶部虚化异常；在「设置 › 外观与图标」开放**自定义全部 177 个 Apple 商店地区**（支持搜索筛选、勾选、拖拽排序与国旗展示）；并修复 FairPlay 高熵插件误拒、登录 `5020`/2FA 提示、未购免费应用首次获取旧版报错与「应用包」批量导入打断问题。安装包均未签名，请使用自用签名工具签名后安装。\r\n\r\n### 🔧 核心修复与优化\r\n\r\n- **修复 iOS 16/27 闪退与 iPadOS 专业模式导航异常**\r\n  - 移除强链接 iOS 17+/18+ 的 `UnevenRoundedRectangle` 与全部 `.onGeometryChange` 调用，改用向后兼容路径与几何读取实现，根治 iOS 16.0 / 16.0.2 / 16.2 打开界面或卡片时因动态符号缺失导致的闪退。\r\n  - 修复 iOS 27.2 beta 2 在应用详情页加载历史版本时偶发崩溃的问题（修正版本行布局优先级与骨架屏几何回调防抖阈值）。\r\n  - 修复 iPadOS 全屏及开启「专业模式」后导航栏切换错乱、标题丢失与工具栏按钮跨标签泄露的问题，改为按当前活动标签隔离独立导航栈。\r\n- **TestFlight 支持 Apple TV 多平台下载、校验修复与顶部优化**\r\n  - TestFlight 详情页新增多平台切换（如 `iOS` / `Apple TV`），支持直接下载 Apple TV（tvOS）测试包，并与同一应用的 iOS 测试包独立索引、互不覆盖。\r\n  - 在「下载」「应用包」「存储空间」「包体详情」「解密详情」等全应用页面为 Apple TV 等非 iPhone 包并列展示单色客户端图标（紧邻单色 TestFlight 图标）；点击 TestFlight 任务与安装包详情均可查看来源、客户端与对应最低系统版本（如 `tvOS`）；Apple TV 测试包下载后与常规商店包一致不显示「安装」按钮且不触发自动安装。\r\n  - 修复 TestFlight 下载大型/多变体游戏（如多架构或超大二进制包）误报「产物校验失败，已清理」的问题：改用流式读取 Mach-O 头部前缀并兼容 FAT 32/64 位架构 `cryptid` 校验，修正替换 SINF 计数与完整变体（`packages.full`）筛选逻辑。\r\n  - 修复进入 TestFlight 应用详情页时顶部状态栏与封面衔接处出现浅色虚化断层的显示异常，改用不透明模糊与导航栏原生外观平滑衔接。\r\n- **设置开放自定义 177 个商店地区（支持搜索筛选与排序）**\r\n  - 在「设置 › 外观与图标 › 商店地区」开放自定义管理搜索页显示的地区列表，覆盖全部 **177** 个 Apple App Store 商店地区（补齐 `AF`、`LI`）。\r\n  - 支持按中文名称、英文名称或 ISO‑2 地区代码实时搜索筛选（精确匹配代码优先置顶）、点击勾选、拖拽排序、国旗与代码同屏展示及一键「恢复默认」（至少保留 1 个地区）。\r\n- **修复 FairPlay 解密误拒、首次获取旧版报错与批量导入体验**\r\n  - 修复专业模式本机 FairPlay 解密部分高熵插件二进制（如 `_codecs_cn`）时被误判校验失败的问题，补充基于解码后指令特征的放行校验。\r\n  - 完善 App Store 登录诊断与错误文案：记录 `SAPSigner` 失败阶段详情，修正 `5020` 与双重认证提示文案，避免误导。\r\n  - 修复未获取过的免费应用首次「获取」并加载历史版本时因 Apple 许可延迟偶发失败的问题（获取许可后自动清理旧缓存并执行短退避重试）。\r\n  - 修复「应用包」批量导入多个 IPA 时中途自动跳进详情页打断队列的问题，新增实时导入计数（`正在添加安装包（已完成/总数）`",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+          "size": 50052300,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "2.3.5",
+      "versionDate": "2026-11-23T15:22:43Z",
+      "versionDescription": "## iPadn 2.3.5\r\n\r\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\r\n\r\n本次为 **v2.3.5** 稳定性修复与体验升级版：根治 **iOS 16.0–16.2 强链接符号闪退**、**iOS 27.2 beta 2 历史版本加载闪退** 与 **iPadOS 全屏/专业模式导航栏异常**；**TestFlight 现支持切换下载 Apple TV 等多平台测试包**并统一展示单色客户端标识，同时修复大型/多变体游戏误报「产物校验失败，已清理」及详情页顶部虚化异常；在「设置 › 外观与图标」开放**自定义全部 177 个 Apple 商店地区**（支持搜索筛选、勾选、拖拽排序与国旗展示）；并修复 FairPlay 高熵插件误拒、登录 `5020`/2FA 提示、未购免费应用首次获取旧版报错与「应用包」批量导入打断问题。安装包均未签名，请使用自用签名工具签名后安装。\r\n\r\n### 🔧 核心修复与优化\r\n\r\n- **修复 iOS 16/27 闪退与 iPadOS 专业模式导航异常**\r\n  - 移除强链接 iOS 17+/18+ 的 `UnevenRoundedRectangle` 与全部 `.onGeometryChange` 调用，改用向后兼容路径与几何读取实现，根治 iOS 16.0 / 16.0.2 / 16.2 打开界面或卡片时因动态符号缺失导致的闪退。\r\n  - 修复 iOS 27.2 beta 2 在应用详情页加载历史版本时偶发崩溃的问题（修正版本行布局优先级与骨架屏几何回调防抖阈值）。\r\n  - 修复 iPadOS 全屏及开启「专业模式」后导航栏切换错乱、标题丢失与工具栏按钮跨标签泄露的问题，改为按当前活动标签隔离独立导航栈。\r\n- **TestFlight 支持 Apple TV 多平台下载、校验修复与顶部优化**\r\n  - TestFlight 详情页新增多平台切换（如 `iOS` / `Apple TV`），支持直接下载 Apple TV（tvOS）测试包，并与同一应用的 iOS 测试包独立索引、互不覆盖。\r\n  - 在「下载」「应用包」「存储空间」「包体详情」「解密详情」等全应用页面为 Apple TV 等非 iPhone 包并列展示单色客户端图标（紧邻单色 TestFlight 图标）；点击 TestFlight 任务与安装包详情均可查看来源、客户端与对应最低系统版本（如 `tvOS`）；Apple TV 测试包下载后与常规商店包一致不显示「安装」按钮且不触发自动安装。\r\n  - 修复 TestFlight 下载大型/多变体游戏（如多架构或超大二进制包）误报「产物校验失败，已清理」的问题：改用流式读取 Mach-O 头部前缀并兼容 FAT 32/64 位架构 `cryptid` 校验，修正替换 SINF 计数与完整变体（`packages.full`）筛选逻辑。\r\n  - 修复进入 TestFlight 应用详情页时顶部状态栏与封面衔接处出现浅色虚化断层的显示异常，改用不透明模糊与导航栏原生外观平滑衔接。\r\n- **设置开放自定义 177 个商店地区（支持搜索筛选与排序）**\r\n  - 在「设置 › 外观与图标 › 商店地区」开放自定义管理搜索页显示的地区列表，覆盖全部 **177** 个 Apple App Store 商店地区（补齐 `AF`、`LI`）。\r\n  - 支持按中文名称、英文名称或 ISO‑2 地区代码实时搜索筛选（精确匹配代码优先置顶）、点击勾选、拖拽排序、国旗与代码同屏展示及一键「恢复默认」（至少保留 1 个地区）。\r\n- **修复 FairPlay 解密误拒、首次获取旧版报错与批量导入体验**\r\n  - 修复专业模式本机 FairPlay 解密部分高熵插件二进制（如 `_codecs_cn`）时被误判校验失败的问题，补充基于解码后指令特征的放行校验。\r\n  - 完善 App Store 登录诊断与错误文案：记录 `SAPSigner` 失败阶段详情，修正 `5020` 与双重认证提示文案，避免误导。\r\n  - 修复未获取过的免费应用首次「获取」并加载历史版本时因 Apple 许可延迟偶发失败的问题（获取许可后自动清理旧缓存并执行短退避重试）。\r\n  - 修复「应用包」批量导入多个 IPA 时中途自动跳进详情页打断队列的问题，新增实时导入计数（`正在添加安装包（已完成/总数）`",
+      "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+      "size": 50052300
+    },
+    {
+      "name": "大玻璃",
+      "bundleIdentifier": "com.glasslight.app",
+      "developerName": "lhjtbk27-star",
+      "subtitle": "给大陆 App 开液态玻璃（自有项目）",
+      "localizedDescription": "杰和 momo 共创的大玻璃 BigGlass，给未适配液态玻璃的大陆 App 开启玻璃效果。",
+      "iconURL": "https://raw.githubusercontent.com/lhjtbk27-star/jie-ipa-source/main/icons/bigglass.png",
+      "tintColor": "#64D2FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.5.0",
+          "buildVersion": "8",
+          "date": "2027-01-01T13:14:27Z",
+          "localizedDescription": "杰和 momo 共创的大玻璃 BigGlass，给未适配液态玻璃的大陆 App 开启玻璃效果。",
+          "downloadURL": "https://github.com/lhjtbk27-star/glasslight/releases/download/ui-47/Glasslight.ipa",
+          "size": 1674608,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "0.5.0",
+      "versionDate": "2027-01-01T13:14:27Z",
+      "versionDescription": "杰和 momo 共创的大玻璃 BigGlass，给未适配液态玻璃的大陆 App 开启玻璃效果。",
+      "downloadURL": "https://github.com/lhjtbk27-star/glasslight/releases/download/ui-47/Glasslight.ipa",
+      "size": 1674608
+    },
+    {
+      "name": "Iris",
+      "bundleIdentifier": "com.iris.app",
+      "developerName": "lhjtbk27-star",
+      "subtitle": "姿势触发 AI 对话（自有项目）",
+      "localizedDescription": "杰和 momo 共创的 Iris：平放语音、竖立视频，姿势即意图。",
+      "iconURL": "https://raw.githubusercontent.com/lhjtbk27-star/jie-ipa-source/main/icons/iris.png",
+      "tintColor": "#BF5AF2",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-20T10:19:15Z",
+          "localizedDescription": "未签名 IPA，企业签后安装。第一条竖链：姿势→通话（无 Key 为演示模式）。",
+          "downloadURL": "https://github.com/lhjtbk27-star/iris/releases/download/iris-14/Iris-unsigned.ipa",
+          "size": 957444,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "0.1.0",
+      "versionDate": "2026-12-20T10:19:15Z",
+      "versionDescription": "未签名 IPA，企业签后安装。第一条竖链：姿势→通话（无 Key 为演示模式）。",
+      "downloadURL": "https://github.com/lhjtbk27-star/iris/releases/download/iris-14/Iris-unsigned.ipa",
+      "size": 957444
+    }
+  ],
+  "news": []
+}
