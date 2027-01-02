@@ -228,20 +228,20 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "3.9.11",
-          "buildVersion": "46",
-          "date": "2027-01-02T04:52:51Z",
-          "localizedDescription": "Samae 3.9.11\n\nFixes **Icon Themes** on iOS versions without Terminus (iOS 26 and 27.3–27.4 beta 1), with automatic carrier recovery and clearer helper errors. The previous published release was 3.9.10.\n\n## 3.9.11\n\nIcon Themes on iOS versions without Terminus (iOS 26 and iOS 27.3–27.4 beta 1) no longer tries the Terminus-only Assets.car engine. It now stays on the WebClips route and recovers from a stale carrier that leaves the hotd0g helper XPC interrupted.\n\n- **No Assets.car attempt on non-Terminus iOS.** The Icon Themes apply path already selected Terminus real icons only when Terminus was available; now the Advanced **Real App Icon** row is also hidden when `SamaeTerminusAccess.isSupported` is false. The Icon Themes screen explains that on those versions it creates WebClips through the hotd0g helper and does not modify `Assets.car`. The Terminus real-icon path on supported iOS 27.0–27.2.1 builds and the A18/M4 manual-start rule are unchanged.\n- **Stale carrier recovery.** A helper grant that fails with an interrupted or invalidated XPC connection (the screenshot's `grant: blobswap: ...; hotd0g: ...` error) now triggers `Hotd0g.refreshCarrierForHelper()`. It temporarily forgets the saved carrier, removes and recreates the visible `Samae.carrier` file in the app's Documents folder so iOS gives it a new FileProvider identifier, retries discovery up to five times while it is indexed, clears the storage-class grant/refusal cache on success, and retries the grant once. If every attempt fails the previous carrier bookmark is restored, so a manual carrier is never silently lost. A 20-second cooldown prevents a failed large batch from repeating the refresh for every icon.\n- **Recovery is non-Terminus only.** The refresh is skipped when Terminus owns the route and when a direct/WebClips-entitled build does not need the helper. Icon Theme file grants and storage-class grants all use the recovery wrapper.\n- **Actionable helper errors.** An unrecovered interrupted XPC error n",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.11/Samae_3.9.11.ipa",
-          "size": 22918640,
+          "version": "3.9.13",
+          "buildVersion": "48",
+          "date": "2027-01-02T12:58:19Z",
+          "localizedDescription": "**Full Changelog**: https://github.com/Mikasa-san/Samae/compare/3.9.12...3.9.13",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.13/Samae_3.9.13.ipa",
+          "size": 22923736,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "3.9.11",
-      "versionDate": "2027-01-02T04:52:51Z",
-      "versionDescription": "Samae 3.9.11\n\nFixes **Icon Themes** on iOS versions without Terminus (iOS 26 and 27.3–27.4 beta 1), with automatic carrier recovery and clearer helper errors. The previous published release was 3.9.10.\n\n## 3.9.11\n\nIcon Themes on iOS versions without Terminus (iOS 26 and iOS 27.3–27.4 beta 1) no longer tries the Terminus-only Assets.car engine. It now stays on the WebClips route and recovers from a stale carrier that leaves the hotd0g helper XPC interrupted.\n\n- **No Assets.car attempt on non-Terminus iOS.** The Icon Themes apply path already selected Terminus real icons only when Terminus was available; now the Advanced **Real App Icon** row is also hidden when `SamaeTerminusAccess.isSupported` is false. The Icon Themes screen explains that on those versions it creates WebClips through the hotd0g helper and does not modify `Assets.car`. The Terminus real-icon path on supported iOS 27.0–27.2.1 builds and the A18/M4 manual-start rule are unchanged.\n- **Stale carrier recovery.** A helper grant that fails with an interrupted or invalidated XPC connection (the screenshot's `grant: blobswap: ...; hotd0g: ...` error) now triggers `Hotd0g.refreshCarrierForHelper()`. It temporarily forgets the saved carrier, removes and recreates the visible `Samae.carrier` file in the app's Documents folder so iOS gives it a new FileProvider identifier, retries discovery up to five times while it is indexed, clears the storage-class grant/refusal cache on success, and retries the grant once. If every attempt fails the previous carrier bookmark is restored, so a manual carrier is never silently lost. A 20-second cooldown prevents a failed large batch from repeating the refresh for every icon.\n- **Recovery is non-Terminus only.** The refresh is skipped when Terminus owns the route and when a direct/WebClips-entitled build does not need the helper. Icon Theme file grants and storage-class grants all use the recovery wrapper.\n- **Actionable helper errors.** An unrecovered interrupted XPC error n",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.11/Samae_3.9.11.ipa",
-      "size": 22918640
+      "version": "3.9.13",
+      "versionDate": "2027-01-02T12:58:19Z",
+      "versionDescription": "**Full Changelog**: https://github.com/Mikasa-san/Samae/compare/3.9.12...3.9.13",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.13/Samae_3.9.13.ipa",
+      "size": 22923736
     },
     {
       "name": "爱啪思道",
